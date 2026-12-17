@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T13:46:37Z",
+ "generated": "2026-12-17T08:57:48Z",
  "source": "https://psl.noaa.gov/thredds/dodsC/Datasets/olr_cdr_day/olr.day.mean.v2.nc",
- "olr_last_date": "2026-12-12",
- "written_last_date": "2026-12-05",
+ "olr_last_date": "2026-12-13",
+ "written_last_date": "2026-12-06",
  "box": {
   "lon": [
    115.0,
